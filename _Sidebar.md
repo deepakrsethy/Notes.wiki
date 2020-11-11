@@ -1,1 +1,1 @@
-[Git Rebase](www.google.com)
+[Git Rebase](https://github.com/deepakrsethy/Notes/wiki/Git-Rebase)
