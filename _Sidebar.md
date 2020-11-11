@@ -1,1 +1,0 @@
-[Git Rebase](https://github.com/deepakrsethy/Notes/wiki/Git-Rebase)
