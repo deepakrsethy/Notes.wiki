@@ -1,6 +1,6 @@
 # # Git Rebase:
 
-origin : asoc master branch : asoc
+origin : asoc master branch <br>
 defect_fix is a branch in your forked repo from asoc master
 
 
